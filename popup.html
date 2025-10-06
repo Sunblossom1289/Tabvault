@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TabVault</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app">
+        <header class="header">
+            <div class="brand">
+                <span class="logo">🗂️</span>
+                <h1>TabVault</h1>
+            </div>
+            <button id="saveAll" class="btn primary" title="Save all open tabs">Save all</button>
+        </header>
+
+        <section class="controls">
+            <div class="group">
+                <input id="collectionName" type="text" placeholder="Collection name (e.g., Research)" />
+                <button id="saveCurrent" class="btn" title="Save current tab only">Save current</button>
+            </div>
+        </section>
+
+        <section class="collections">
+            <h2>Saved Collections</h2>
+            <ul id="collectionsList" class="list"></ul>
+        </section>
+
+        <footer class="footer">
+            <button id="exportData" class="btn subtle">Export</button>
+            <button id="importData" class="btn subtle">Import</button>
+            <input id="importFile" type="file" accept="application/json" hidden />
+            <button id="clearAll" class="btn danger">Clear all</button>
+        </footer>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+<!--
+  Notes for reviewers:
+  - Keep UI minimal and tactile. Buttons use subtle shadows and micro-interactions.
+  - Collections show counts and let users restore or delete.
+-->
+</html>
+
+

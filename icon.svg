@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <!-- Background card -->
+  <rect x="8" y="10" width="112" height="108" rx="16" fill="#151922" stroke="#222838" stroke-width="2" filter="url(#shadow)"/>
+
+  <!-- Simple folder/tab motif -->
+  <path d="M28 44h28l8 8h36c4.418 0 8 3.582 8 8v28c0 4.418-3.582 8-8 8H28c-4.418 0-8-3.582-8-8V52c0-4.418 3.582-8 8-8z" fill="#1b2130" stroke="#222838" stroke-width="2"/>
+  <rect x="36" y="56" width="56" height="8" rx="4" fill="#7aa2f7"/>
+  <rect x="36" y="72" width="40" height="8" rx="4" fill="#7aa2f7" opacity="0.8"/>
+
+  <!-- Monogram TV for identity -->
+  <g fill="#7aa2f7">
+    <path d="M30 30h68v6H66v30h-6V36H30z" opacity="0.95"/>
+    <path d="M84 66c-11.046 0-20-8.954-20-20s8.954-20 20-20 20 8.954 20 20-8.954 20-20 20zm0-6c7.732 0 14-6.268 14-14s-6.268-14-14-14-14 6.268-14 14 6.268 14 14 14z" opacity="0.9"/>
+  </g>
+</svg>
+
+
